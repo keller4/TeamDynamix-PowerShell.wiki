@@ -58,6 +58,6 @@ A gap in TeamDynamix's reporting is that it's difficult to get the Feed informat
 
 ### Reports
 `Get-TDOpenTicketActivity` - Used to get HTML reports of open/stale tickets for users, groups, and departments in a date range.  
-`Get-TDTicketActivityCounts` - Used to get reports of ticket openings and closings during a time-interval, with a past comparison (default is the prior week). Also shows the basic ticket information in a GridView and will open selected tickets for closer inspection.
+`Get-TDTicketActivityCounts` - Used to get reports of ticket openings and closings during a time-interval, with a past comparison (default is the prior week). Also shows the basic ticket information in a GridView and will open selected tickets for closer inspection.  
 `Get-TDReport` - Used to get reports created in TeamDynamix via the command-line. Use the _-WithData_ option to retrieve the actual report data.
 
