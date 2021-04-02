@@ -37,7 +37,8 @@ To find out what commands are available in the current version of this module, t
 `Get-Command -Module TeamDynamix`
 
 To get help on a specific command, issue `Get-Help command` (note that `Get-Help` can be abbreviated as `Help`). For example, the following will display information regarding getting TeamDynamix user information:  
-`Help Get-TDUser`
+`Help Get-TDUser`  
+Because this module currently relies on comment-based help, dynamic parameters don't appear in the help text. To discover these "hidden" parameters, either use the `Start-GUI` command which shows all option in its _Execute_ function, or let Intellisense assist you by typing the command followed by a space, then hyphen, then tab through all possible parameters. Creating XML help files has suddenly become a priority.
 
 **Warning**  
 As my associate Bob Black of Miami University once said, "_Automation can break things very quickly._"  
