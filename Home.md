@@ -50,7 +50,7 @@ A fun way to begin is to use the, still experimental, GUI interface. To get star
 For real work, you'll want to use the command-line interface, since you can pipe output into other commands for more complex actions.
 
 The most commonly-used commands are `Get-TDUser`, `Get-TDTicket` and `Get-TDAsset`. If you have a large environment and you're experimenting, consider using the -MaxResults command to limit the results returned. There's no reason to abuse the TeamDynamix system for testing. I'd suggest assigning results to a variable so you can look at them in detail, and not have page after page scrolling by on the screen. Try:  
-`$Tickets = Get-TDTicket -MaxResults 5`
+`$Tickets = Get-TDTicket -MaxResults 5`  
 `$Tickets | Out-GridView`
 
 A gap in TeamDynamix's reporting is that it's difficult to get the Feed information. Following from the example above, it's easy to get the feed this way:  
