@@ -4,6 +4,7 @@
 To use the TeamDynamix-PowerShell tool in a new environment, it must be configured. As of version 2.0, you'll need to edit the Configuration.psd1 file using your favorite text editor. The included version of the file has sample settings. The settings you must set are:
 
 * DefaultEmailDomain
+* UsernameRegex
 * DefaultAssetCIsApp
 * DefaultTicketingApp
 * DefaultPortalApp
@@ -11,6 +12,8 @@ To use the TeamDynamix-PowerShell tool in a new environment, it must be configur
 * DefaultTDPortalPreviewBaseURI
 
 **DefaultEmailDomain** - This is the email address domain used for your users. Currently, this module assumes that all users share a common email domain (what comes after the @ in an email address). Most commands will work correctly if this is not true, but a few will have errors. So, set something sensible here, even if it's not always true.
+
+**UsernameRegex** - This is a regular expression that describes what a valid username looks like (what comes before the @ in an email address). If you're not sure, or don't know what a regular expression is, just use `".*"`. That will cause the username format check to be skipped.
 
 **DefaultAssetCIsApp** - This is the name of the default assets application that will be used for asset commands if the app isn't otherwise specified. You can find the name of the app in the TeamDynamix admin console, under _Applications_. Choose the one that you'll use the most frequently.
 
