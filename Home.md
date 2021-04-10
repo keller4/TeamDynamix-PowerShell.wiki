@@ -1,7 +1,7 @@
 # Getting Started with TeamDynamix and PowerShell
 
 ## Configuration
-To use the TeamDynamix-PowerShell tool in a new environment, it must be configured. As of version 2.0, you'll need to edit the Configuration.psd1 file using your favorite text editor. The included version of the file has sample settings. The settings you must set are:
+To use the TeamDynamix-PowerShell tool in a new environment, it must be configured. The configuration file, Configuration.psd1, is created automatically  the first time the module is imported. As of version 2.0, you'll need to edit the Configuration.psd1 file using your favorite text editor. The default version of the file has sample settings. The settings you must set are:
 
 * DefaultEmailDomain
 * UsernameRegex
